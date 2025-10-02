@@ -1,0 +1,14 @@
+# runtime/data
+unsubscribes.db
+progress.json
+send_log.csv
+suppression.txt
+
+# notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# python
+__pycache__/
+*.pyc
+.env
